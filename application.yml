@@ -1,0 +1,14 @@
+# Shared configuration, served by config-service to every client service.
+# This repository is public: never add passwords, tokens or private keys.
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+
+server:
+  shutdown: graceful
